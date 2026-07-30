@@ -1,0 +1,14 @@
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Lokalne ustawienia Claude Code
+.claude/
+
+# Vercel
+.vercel
+
+# Node (na wszelki wypadek)
+node_modules/
+npm-debug.log*

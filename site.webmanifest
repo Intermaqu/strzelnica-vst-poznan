@@ -1,0 +1,13 @@
+{
+  "name": "Strzelnica VST Pro — Anakonda Poznań",
+  "short_name": "Strzelnica VST Pro",
+  "description": "Interaktywna strzelnica treningowa w Poznaniu — realny odrzut, system Smokeless Range®, 135-calowy ekran.",
+  "lang": "pl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0c10",
+  "theme_color": "#0a0c10",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
